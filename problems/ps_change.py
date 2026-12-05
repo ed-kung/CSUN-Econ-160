@@ -10,7 +10,7 @@ class PSChange(GenericProblem):
         # pscale/qscale (price and quantity per grid unit) come from the good
         "good": Good.get("widgets"),
         "equilibrium": (6, 6),
-        "new_supply_point": (8, 8),
+        "new_equilibrium_point": (8, 8),
         "old_demand_point": (0, 12)
     }
     rpg_topic = "consumer-producer-surplus"
@@ -19,16 +19,16 @@ class PSChange(GenericProblem):
     def build(self, rng):
         p = self.params
         equilibrium = Point(x=p['equilibrium'][0], y=p['equilibrium'][1])
-        new_supply_point = Point(x=p['new_supply_point'][0], y=p['new_supply_point'][1])
+        new_equilibrium_point = Point(x=p['new_equilibrium_point'][0], y=p['new_equilibrium_point'][1])
         old_demand_point = Point(x=p['old_demand_point'][0], y=p['old_demand_point'][1])
 
-        supply = LinearSupply.from_points(new_supply_point, equilibrium, label="S", labelstyle="label", labelshift=0.2)
+        supply = LinearSupply.from_points(new_equilibrium_point, equilibrium, label="S", labelstyle="label", labelshift=0.2)
         demand1 = LinearDemand.from_points(old_demand_point, equilibrium, label="D1", labelstyle="label", labelshift=0.2)
-        demand2 = LinearDemand.from_point_slope(point=new_supply_point, slope=-demand1.b, label="D2", labelstyle="label", labelshift=0.2, color='red')
+        demand2 = LinearDemand.from_point_slope(point=new_equilibrium_point, slope=-demand1.b, label="D2", labelstyle="label", labelshift=0.2, color='red')
         market1 = LinearMarket(demand=demand1, supply=supply)
         market2 = LinearMarket(demand=demand2, supply=supply)
 
-        PS_change = 0.5 * (new_supply_point.y - equilibrium.y) * (new_supply_point.x + equilibrium.x)
+        PS_change = 0.5 * (new_equilibrium_point.y - equilibrium.y) * (new_equilibrium_point.x + equilibrium.x)
 
         good = p['good']
         axis = Axis(
@@ -93,15 +93,15 @@ class PSChange(GenericProblem):
 
             flip = rng.integers(0, 2)
             if flip == 0:
-                new_supply_point = (rng.integers(2, eq_x), rng.integers(2, eq_y))
+                new_equilibrium_point = (rng.integers(2, eq_x), rng.integers(2, eq_y))
             else:
-                new_supply_point = (rng.integers(eq_x+1, 11), rng.integers(eq_y+1, 11))
+                new_equilibrium_point = (rng.integers(eq_x+1, 11), rng.integers(eq_y+1, 11))
 
             equilibrium = (eq_x, eq_y)
 
             yield {
                 'good': good,
                 'equilibrium': equilibrium,
-                'new_supply_point': new_supply_point,
+                'new_equilibrium_point': new_equilibrium_point,
                 'old_demand_point': old_demand_point
             }

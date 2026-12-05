@@ -10,7 +10,7 @@ class PSChangeWord(PSChange):
         super().build(rng)   # curves, solution, and check_solution inputs
         p = self.params
         good = p['good']
-        (q1, p1), (q2, p2) = p['equilibrium'], p['new_supply_point']
+        (q1, p1), (q2, p2) = p['equilibrium'], p['new_equilibrium_point']
         price1, price2 = Scaled(p1, good.pscale, numtype='$'), Scaled(p2, good.pscale, numtype='$')
         qty1, qty2 = Scaled(q1, good.qscale), Scaled(q2, good.qscale)
         direction = "increases" if q2 > q1 else "decreases"
