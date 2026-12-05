@@ -80,6 +80,86 @@
     "solution": "<p>1. -$35m</p>\n"
   },
   {
+    "setup": "<p><p>The perfectly competitive market for widgets is in equilibrium, with an equilibrium price of $30 per widget and an equilibrium quantity traded of 300k widgets. One day, supply decreases, and the new equilibrium price is $35 per widget and the new quantity traded is 200k widgets.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$1.25m</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for coffee is in equilibrium, with an equilibrium price of $25 per bag of coffee and an equilibrium quantity traded of 6k bags of coffee. One day, supply decreases, and the new equilibrium price is $40 per bag of coffee and the new quantity traded is 3k bags of coffee.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$67.5k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for t-shirts is in equilibrium, with an equilibrium price of $35 per t-shirt and an equilibrium quantity traded of 60k t-shirts. One day, supply decreases, and the new equilibrium price is $40 per t-shirt and the new quantity traded is 30k t-shirts.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$225k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for computers is in equilibrium, with an equilibrium price of $600 per computer and an equilibrium quantity traded of 3k computers. One day, supply increases, and the new equilibrium price is $500 per computer and the new quantity traded is 3.5k computers.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. $325k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for t-shirts is in equilibrium, with an equilibrium price of $30 per t-shirt and an equilibrium quantity traded of 500k t-shirts. One day, supply decreases, and the new equilibrium price is $35 per t-shirt and the new quantity traded is 200k t-shirts.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$1.75m</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for robots is in equilibrium, with an equilibrium price of $3k per robot and an equilibrium quantity traded of 35k robots. One day, supply decreases, and the new equilibrium price is $4.5k per robot and the new quantity traded is 15k robots.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$37.5m</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for corn is in equilibrium, with an equilibrium price of $60 per bushel of corn and an equilibrium quantity traded of 300k bushels of corn. One day, supply decreases, and the new equilibrium price is $80 per bushel of corn and the new quantity traded is 150k bushels of corn.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$4.5m</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for coffee is in equilibrium, with an equilibrium price of $25 per bag of coffee and an equilibrium quantity traded of 500k bags of coffee. One day, supply decreases, and the new equilibrium price is $30 per bag of coffee and the new quantity traded is 300k bags of coffee.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$2m</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for corn is in equilibrium, with an equilibrium price of $60 per bushel of corn and an equilibrium quantity traded of 700 bushels of corn. One day, supply increases, and the new equilibrium price is $50 per bushel of corn and the new quantity traded is 1k bushels of corn.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. $8.5k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for robots is in equilibrium, with an equilibrium price of $3k per robot and an equilibrium quantity traded of 6m robots. One day, supply decreases, and the new equilibrium price is $4k per robot and the new quantity traded is 2m robots.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$4B</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for doodads is in equilibrium, with an equilibrium price of $6 per doodad and an equilibrium quantity traded of 2k doodads. One day, supply decreases, and the new equilibrium price is $8 per doodad and the new quantity traded is 1k doodads.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$3k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for computers is in equilibrium, with an equilibrium price of $600 per computer and an equilibrium quantity traded of 2.5k computers. One day, supply increases, and the new equilibrium price is $500 per computer and the new quantity traded is 3k computers.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. $275k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for t-shirts is in equilibrium, with an equilibrium price of $30 per t-shirt and an equilibrium quantity traded of 700 t-shirts. One day, supply increases, and the new equilibrium price is $25 per t-shirt and the new quantity traded is 900 t-shirts.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. $4k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for coffee is in equilibrium, with an equilibrium price of $35 per bag of coffee and an equilibrium quantity traded of 700 bags of coffee. One day, supply decreases, and the new equilibrium price is $45 per bag of coffee and the new quantity traded is 200 bags of coffee.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$4.5k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for coffee is in equilibrium, with an equilibrium price of $30 per bag of coffee and an equilibrium quantity traded of 5m bags of coffee. One day, supply increases, and the new equilibrium price is $25 per bag of coffee and the new quantity traded is 8m bags of coffee.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. $32.5m</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for sneakers is in equilibrium, with an equilibrium price of $35 per pair of sneakers and an equilibrium quantity traded of 3.5k pairs of sneakers. One day, supply decreases, and the new equilibrium price is $40 per pair of sneakers and the new quantity traded is 2.5k pairs of sneakers.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$15k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for coffee is in equilibrium, with an equilibrium price of $30 per bag of coffee and an equilibrium quantity traded of 30k bags of coffee. One day, supply decreases, and the new equilibrium price is $45 per bag of coffee and the new quantity traded is 10k bags of coffee.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$300k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for corn is in equilibrium, with an equilibrium price of $60 per bushel of corn and an equilibrium quantity traded of 4k bushels of corn. One day, supply decreases, and the new equilibrium price is $70 per bushel of corn and the new quantity traded is 3k bushels of corn.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$35k</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for coffee is in equilibrium, with an equilibrium price of $25 per bag of coffee and an equilibrium quantity traded of 8m bags of coffee. One day, supply decreases, and the new equilibrium price is $40 per bag of coffee and the new quantity traded is 2m bags of coffee.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$75m</p>\n"
+  },
+  {
+    "setup": "<p><p>The perfectly competitive market for USB sticks is in equilibrium, with an equilibrium price of $14 per USB stick and an equilibrium quantity traded of 7m USB sticks. One day, supply decreases, and the new equilibrium price is $20 per USB stick and the new quantity traded is 2m USB sticks.</p></p>\n<p>1. Calculate the change in consumer surplus.</p>\n",
+    "solution": "<p>1. -$27m</p>\n"
+  },
+  {
     "setup": "<p><p>Supply and demand in the perfectly competitive market for doodads is shown in the diagram below.</p><img src=\"/CSUN-Econ-160/assets/images/graphs/p_s_change_rpg0_graph.png\"><p>One day, the demand curve changes from D1 to D2.</p></p>\n<p>1. Calculate the change in producer surplus as demand moves from D1 to D2.</p>\n",
     "solution": "<p>1. $65k</p>\n"
   },
