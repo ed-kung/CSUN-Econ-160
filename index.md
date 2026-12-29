@@ -31,11 +31,11 @@ nav_order: 1
 
 ### Lectures
 
-- Section XX: MW XX:XXam - XX:XXpm @ Bookstein XXXX
+- Section 01: MW 1:00pm - 2:15pm @ Johnson Auditorium
 
 ### Office Hours
 
-- XX XX:XXam - XX:XXam @ Bookstein 4252
+- M 2:20pm - 3:20pm @ Bookstein 4252
 
 ### Course Organization
 
@@ -53,8 +53,8 @@ This course meets for two lectures a week, in person.
 	
 - **Textbook Problems (10%)**
 
-    Due Fridays at midnight. You have unlimited attempts before the due date. Submissions after the due date will be accepted but will receive a maximum of 60% credit. Late submissions are due by the last day of class.
-    
+    Due Fridays at midnight. You have unlimited attempts before the due date. Submissions after the due date will be accepted but will receive a maximum of 60% credit. Late submissions are due by the last day of class, but will receive a late penalty.
+   
 - **Midterm Exams (40%)**
 
     There will be two midterm exams, each worth 20% of your grade. These will be multiple choice, in-person exams.
@@ -80,28 +80,31 @@ This course meets for two lectures a week, in person.
 
 ## Tentative Schedule
 
-| Week | Dates         | Lecture 1                            | Lecture 2                                   |  
-| ---: | :------------ | :----------------------------------- | :------------------------------------------ | 
-|    1 | X/XX, X/XX    | XX                         | XX                                 |   
-|    2 | X/XX, X/X     | XX         | XX                  |
-|    3 | X/X, X/X      | XX             | XX                                |
-|    4 | XX    | XX               | XX                         |
-|    5 | XX   | XX | XX                            |
-|    6 | XX    | XX                        | XX                          |
-|    7 | XX    | XX            | XX                    |
-|    8 | XX  | XX            | XX               |
-|    9 | XX  | XX                 | XX                        |
-|   10 | XX  | XX           | XX                            |
-|   11 | XX    | XX                        | XX                          |
-|   12 | XX   | XX                           | XX                 |
-|   13 | XX  | XX             | XX                               |
-|   14 | XX  | XX                       | XX           |
-|   15 | XX   | XX                      | XX                     |
-|   16 | XX    | XX             | XX                            |    
+## Tentative Schedule
+
+| Week | Dates         | Monday                                   | Wednesday                                   |  
+| ---: | :------------ | :--------------------------------------- | :------------------------------------------ | 
+|    1 | 1/18, 1/20    | **NO CLASS**                             | Ch.1: Introduction                          |   
+|    2 | 1/25, 1/27    | Ch.2: Decisions, Decisions               | Ch.3: Specizliation and Trade               |
+|    3 | 2/1, 2/3      | Discussion Session                       | Ch.4: Supply and Demand                     |
+|    4 | 2/8, 2/10     | Discussion Session                       | Ch.5: Using Supply and Demand               |
+|    5 | 2/15, 2/17    | Ch.6: Elasticity                         | Review Session                              |
+|    6 | 2/22, 2/24    | **NO CLASS**                             | **MIDTERM 1**{: style="color: red"}         |
+|    7 | 3/1, 3/3      | Ch.7: Consumer and Producer Surplus      | Discussion Session                          |
+|    8 | 3/8, 3/10     | Ch.8: Taxation                           | Discussion Session                          |
+|    9 | 3/15, 3/17    | **NO CLASS - SPRING BREAK**              | **NO CLASS - SPRING BREAK**                 |
+|   10 | 3/22, 3/24    | Ch.9: International Trade                | Discussion Session                          |
+|   11 | 3/29, 3/31    | Ch.10: Public Goods and Common Resources | **NO CLASS - FARMWORKERS DAY**              | 
+|   12 | 4/5, 4/7      | Ch.11 Externalities                      | Review Session                              |
+|   13 | 4/12, 4/14    | **MIDTERM 2**{: style="color: red"}      | Ch.12: The Costs of Production              |
+|   14 | 4/19, 4/21    | Discussion Session                       | Ch.13: Perfectly Competitive Markets        | 
+|   15 | 4/26, 4/28    | Discussion Session                       | Ch.14: Monopoly                             |
+|   16 | 5/3, 5/5      | Ch.15: Monopolistic Competition          | Review Session                              |
+|   17 | 5/12          | **NO CLASS**                             | **FINAL EXAM**{: style="color: red"}        |
 
 Final Exam: 
 
-- Section XX (XX XX:XX section): TBD
+- Section 01 (MW 1:00pm section): Wednesday 5/12 12:45pm - 2:45pm @ Johnson Auditorium
 
 ---
 
@@ -201,11 +204,11 @@ Requests for absences, extensions, or late submissions must be submitted by emai
 
 No makeups will be given for the midterms. If you have a valid reason for missing a midterm, you will be excused from the midterm. The weight of the midterm for your final grade will be allocated to the final exam.
 
-**AI Policy**
+**AI Policy / Own Your Work Policy**
 
-You are allowed to use AI for any at-home assignments to help refine your writing and your thinking. However, you are not allowed to directly submit AI generated content, either in part or in whole, and **you must be able to understand and explain any material that you submit**.
+You are allowed to use AI for any take-home assignments to help refine your writing and your thinking. However, you are not allowed to directly submit AI generated content, either in part or in whole, and **you must be able to understand and explain any material that you submit**.
 
-If I suspect your submission of being generated by AI, you may be asked to explain your submission via oral examination. If you cannot demonstrate a level of understanding consistent with the submitted work, you will receive a penalty on the assignment (including potentially a zero) and you may be referred to Student Affairs under the academic integrity policy.
+You may at any time be asked to verbally explain your submissions on any assignment. If you cannot demonstrate a level of understadning consistent with the submitted work, you may receive a penalty on the assignment (including potentially a zero), and you may be referred to Student Affairs.
 
 **Academic Integrity**
 
