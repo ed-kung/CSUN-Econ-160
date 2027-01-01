@@ -43,15 +43,15 @@ This course meets for two lectures a week, in person.
 
 ### Grading
 
-- **Attendance (10%)**
+- **Attendance (5%)**
     
-	Everyone starts with full credit. Attendance will be checked randomly or if the classroom looks half empty. Those not present when attendance is checked will lose 1 attendance point (out of 10 total).
+	Everyone starts with full credit. Attendance will be checked randomly or if the classroom looks half empty. Those not present when attendance is checked will lose 1 attendance point (out of 5 total).
 
 - **In-Class Quizzes (10%)**
 
     I will occassionally give a short (5-10 minutes) in-class quiz. The quizzes are administered on Canvas so bring a device capable of internet access. 
 	
-- **Textbook Problems (10%)**
+- **Textbook Problems (15%)**
 
     Due Fridays at midnight. You have unlimited attempts before the due date. Submissions after the due date will be accepted but will receive a maximum of 60% credit. Late submissions are due by the last day of class, but will receive a late penalty.
    
