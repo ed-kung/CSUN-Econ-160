@@ -100,7 +100,6 @@ This course meets for two lectures a week, in person.
 |   14 | 4/19, 4/21    | Discussion Session                       | Ch.13: Perfectly Competitive Markets        | 
 |   15 | 4/26, 4/28    | Discussion Session                       | Ch.14: Monopoly                             |
 |   16 | 5/3, 5/5      | Ch.15: Monopolistic Competition          | Review Session                              |
-|   17 | 5/12          | **NO CLASS**                             | **FINAL EXAM**{: style="color: red"}        |
 
 Final Exam: 
 
